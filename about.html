@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet the talented team at Luxe Layers Salon. Learn our story, our values, and the artists who make the magic happen." />
+  <title>About Us | Luxe Layers Salon</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">Luxe <span>Layers</span></a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html#book" class="nav__cta">Book Now</a>
+      <button class="nav__hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" role="dialog" aria-label="Mobile navigation">
+    <button class="nav__mobile-close" aria-label="Close menu">&times;</button>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html#book" class="btn btn-primary" style="margin-top:8px;width:fit-content;">Book Now</a>
+  </div>
+
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="page-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=1600&q=80&auto=format&fit=crop');"></div>
+      <div class="page-hero__overlay"></div>
+      <div class="page-hero__content">
+        <span class="section-label" style="color:var(--color-gold-light);">Who We Are</span>
+        <h1>Our Story</h1>
+        <p>Passion, craft, and community — the heart of everything we do.</p>
+      </div>
+    </section>
+
+    <!-- ==============================
+         SALON STORY
+         ============================== -->
+    <section class="section section--cream">
+      <div class="container">
+        <div class="about-story">
+
+          <div class="about-story__images fade-in">
+            <img
+              class="about-story__img-main"
+              src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700&q=80&auto=format&fit=crop"
+              alt="The interior of Luxe Layers Salon"
+              loading="lazy"
+            />
+            <img
+              class="about-story__img-accent"
+              src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500&q=80&auto=format&fit=crop"
+              alt="Stylist consulting with a client"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="fade-in delay-1">
+            <span class="section-label">Our Beginning</span>
+            <h2 class="section-heading">Born from a Passion for People</h2>
+            <div class="intro__divider" style="width:48px;height:2px;background:var(--color-gold);margin:24px 0;"></div>
+
+            <p>
+              In 2012, Elena Marchetti walked away from a comfortable position at one of Manhattan's most established salons with a clear vision: to create a space where both clients and stylists could thrive.
+            </p>
+            <p style="color:var(--color-text-muted);">
+              She opened Luxe Layers in a sunlit corner suite on Madison Avenue with just three chairs and a philosophy that has guided every decision since — <em>great hair is personal</em>. No two people sit in our chair the same way, and no two appointments should feel the same.
+            </p>
+            <p style="color:var(--color-text-muted);">
+              Over the next decade, we grew organically through word of mouth, earning a reputation for color artistry, curl expertise, and a client experience that felt genuinely warm rather than transactional. Today, our team of eight stylists serves hundreds of regular clients across New York — and counting.
+            </p>
+
+            <div style="display:flex;gap:40px;margin-top:32px;flex-wrap:wrap;">
+              <div>
+                <div style="font-family:var(--font-heading);font-size:2rem;color:var(--color-gold);line-height:1;" data-count="12" data-suffix="+">12+</div>
+                <div style="font-size:0.78rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-text-muted);margin-top:4px;">Years Open</div>
+              </div>
+              <div>
+                <div style="font-family:var(--font-heading);font-size:2rem;color:var(--color-gold);line-height:1;" data-count="8" data-suffix="">8</div>
+                <div style="font-size:0.78rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-text-muted);margin-top:4px;">Lead Stylists</div>
+              </div>
+              <div>
+                <div style="font-family:var(--font-heading);font-size:2rem;color:var(--color-gold);line-height:1;" data-count="4200" data-suffix="+">4,200+</div>
+                <div style="font-size:0.78rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-text-muted);margin-top:4px;">Happy Clients</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         VALUES
+         ============================== -->
+    <section class="section section--beige" aria-labelledby="values-heading">
+      <div class="container text-center">
+        <span class="section-label">What Drives Us</span>
+        <h2 id="values-heading" class="section-heading">Our Guiding Values</h2>
+        <p class="section-subtext">These aren't just words on a wall — they shape how we hire, how we train, and how we show up for every single client.</p>
+
+        <div class="values-grid">
+
+          <div class="value-card fade-in">
+            <div class="value-card__icon">🎯</div>
+            <h3 class="value-card__title">Intentional Craft</h3>
+            <p class="value-card__text">We invest in ongoing education so our team is always working with the latest techniques, tools, and color science — not just following trends, but setting them.</p>
+          </div>
+
+          <div class="value-card fade-in delay-1">
+            <div class="value-card__icon">🤝</div>
+            <h3 class="value-card__title">Genuine Connection</h3>
+            <p class="value-card__text">We take time to understand you before we touch your hair. A great haircut starts with a great conversation about who you are and what you actually need.</p>
+          </div>
+
+          <div class="value-card fade-in delay-2">
+            <div class="value-card__icon">🌿</div>
+            <h3 class="value-card__title">Conscious Beauty</h3>
+            <p class="value-card__text">We prioritize professional products that are free from harmful chemicals and are never tested on animals. Looking good and doing good aren't mutually exclusive.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         TEAM
+         ============================== -->
+    <section class="section" aria-labelledby="team-heading">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">The Artists</span>
+          <h2 id="team-heading" class="section-heading">Meet Your Stylists</h2>
+          <p class="section-subtext">A team of dedicated hair professionals who bring a diverse range of specialties, styles, and personalities to every appointment.</p>
+        </div>
+
+        <div class="team-grid">
+
+          <div class="team-card fade-in">
+            <div class="team-card__image-wrap">
+              <img
+                class="team-card__image"
+                src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&q=80&auto=format&fit=crop&crop=face"
+                alt="Elena Marchetti — Founder & Master Stylist"
+                loading="lazy"
+              />
+              <div class="team-card__overlay">
+                <div class="team-card__social">
+                  <a href="#" aria-label="Instagram">&#9825;</a>
+                  <a href="#" aria-label="Book with Elena">✂</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="team-card__name">Elena Marchetti</h3>
+            <div class="team-card__role">Founder &amp; Master Stylist</div>
+            <p class="team-card__bio">20 years of expertise in precision cutting and advanced color correction. Elena's philosophy: every client deserves to feel like themselves — only better.</p>
+          </div>
+
+          <div class="team-card fade-in delay-1">
+            <div class="team-card__image-wrap">
+              <img
+                class="team-card__image"
+                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&q=80&auto=format&fit=crop&crop=face"
+                alt="Sofia Reyes — Color Specialist"
+                loading="lazy"
+              />
+              <div class="team-card__overlay">
+                <div class="team-card__social">
+                  <a href="#" aria-label="Instagram">&#9825;</a>
+                  <a href="#" aria-label="Book with Sofia">✂</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="team-card__name">Sofia Reyes</h3>
+            <div class="team-card__role">Color Specialist</div>
+            <p class="team-card__bio">Trained at the Vidal Sassoon Academy in Los Angeles. Sofia is the person to see for balayage, lived-in color, and creative transformations.</p>
+          </div>
+
+          <div class="team-card fade-in delay-2">
+            <div class="team-card__image-wrap">
+              <img
+                class="team-card__image"
+                src="https://images.unsplash.com/photo-1545167622-3a6ac756afa4?w=400&q=80&auto=format&fit=crop&crop=face"
+                alt="James Okonkwo — Curl &amp; Texture Expert"
+                loading="lazy"
+              />
+              <div class="team-card__overlay">
+                <div class="team-card__social">
+                  <a href="#" aria-label="Instagram">&#9825;</a>
+                  <a href="#" aria-label="Book with James">✂</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="team-card__name">James Okonkwo</h3>
+            <div class="team-card__role">Curl &amp; Texture Expert</div>
+            <p class="team-card__bio">A specialist in Type 3 and 4 curl patterns, James helps clients understand and embrace their natural texture with cuts and routines that actually work.</p>
+          </div>
+
+          <div class="team-card fade-in delay-3">
+            <div class="team-card__image-wrap">
+              <img
+                class="team-card__image"
+                src="https://images.unsplash.com/photo-1526510747491-58f928ec870f?w=400&q=80&auto=format&fit=crop&crop=face"
+                alt="Anya Volkov — Bridal &amp; Occasion Stylist"
+                loading="lazy"
+              />
+              <div class="team-card__overlay">
+                <div class="team-card__social">
+                  <a href="#" aria-label="Instagram">&#9825;</a>
+                  <a href="#" aria-label="Book with Anya">✂</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="team-card__name">Anya Volkov</h3>
+            <div class="team-card__role">Bridal &amp; Occasion Stylist</div>
+            <p class="team-card__bio">With a background in editorial styling, Anya creates stunning updos and special-occasion looks that photograph beautifully and feel comfortable all day.</p>
+          </div>
+
+        </div>
+
+        <div style="text-align:center;margin-top:52px;">
+          <p style="color:var(--color-text-muted);margin-bottom:20px;">Want to find the right stylist for your hair type?</p>
+          <a href="contact.html" class="btn btn-outline-dark">Contact Us for a Recommendation</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==============================
+         AWARDS / RECOGNITION
+         ============================== -->
+    <section class="section section--dark" aria-label="Awards and recognition">
+      <div class="container text-center">
+        <span class="section-label" style="color:var(--color-gold-light);">Recognition</span>
+        <h2 style="color:var(--color-white);margin-bottom:16px;">Industry Awards &amp; Features</h2>
+        <p style="color:rgba(212,197,176,0.7);max-width:520px;margin:0 auto 48px;">We're proud to be recognized by the beauty community and local press alike.</p>
+
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;max-width:800px;margin:0 auto;">
+          <div style="padding:24px;border:1px solid rgba(255,255,255,0.1);border-radius:8px;">
+            <div style="font-family:var(--font-heading);font-size:1.05rem;color:var(--color-white);margin-bottom:6px;">NY Mag</div>
+            <div style="font-size:0.78rem;color:rgba(212,197,176,0.6);">Best of NY 2023</div>
+          </div>
+          <div style="padding:24px;border:1px solid rgba(255,255,255,0.1);border-radius:8px;">
+            <div style="font-family:var(--font-heading);font-size:1.05rem;color:var(--color-white);margin-bottom:6px;">Allure</div>
+            <div style="font-size:0.78rem;color:rgba(212,197,176,0.6);">Editor's Pick 2022</div>
+          </div>
+          <div style="padding:24px;border:1px solid rgba(255,255,255,0.1);border-radius:8px;">
+            <div style="font-family:var(--font-heading);font-size:1.05rem;color:var(--color-white);margin-bottom:6px;">Yelp Elite</div>
+            <div style="font-size:0.78rem;color:rgba(212,197,176,0.6);">Top Salon NYC</div>
+          </div>
+          <div style="padding:24px;border:1px solid rgba(255,255,255,0.1);border-radius:8px;">
+            <div style="font-family:var(--font-heading);font-size:1.05rem;color:var(--color-white);margin-bottom:6px;">Google</div>
+            <div style="font-size:0.78rem;color:rgba(212,197,176,0.6);">4.9 ★ (680+ reviews)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner" aria-label="Book an appointment">
+      <div class="cta-banner__bg" style="background-image:url('https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=1600&q=80&auto=format&fit=crop');"></div>
+      <div class="cta-banner__overlay"></div>
+      <div class="cta-banner__content">
+        <span class="section-label" style="color:var(--color-gold-light);">Come See Us</span>
+        <h2>Find Your Perfect Stylist</h2>
+        <p>Not sure who to book with? Call us and we'll match you with the right artist for your hair type and goals.</p>
+        <div class="cta-banner__actions">
+          <a href="contact.html#book" class="btn btn-primary">Book an Appointment</a>
+          <a href="tel:+15559271834" class="btn btn-outline">Call (555) 927-1834</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__logo">Luxe <span>Layers</span></div>
+        <p class="footer__desc">Midtown's premier hair studio — where artistry meets expertise.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">&#xe900;</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="TikTok">&#x266B;</a>
+          <a href="#" aria-label="Pinterest">P</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__col-title">Quick Links</div>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Services</div>
+        <ul class="footer__links">
+          <li><a href="services.html#cuts">Haircuts</a></li>
+          <li><a href="services.html#color">Coloring</a></li>
+          <li><a href="services.html#styling">Styling</a></li>
+          <li><a href="services.html#treatments">Treatments</a></li>
+          <li><a href="services.html#extensions">Extensions</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Visit Us</div>
+        <ul class="footer__contact-list">
+          <li class="footer__contact-item"><span>📍</span><span>248 Madison Avenue, Suite 4<br>New York, NY 10016</span></li>
+          <li class="footer__contact-item"><span>📞</span><a href="tel:+15559271834" style="color:inherit;">(555) 927-1834</a></li>
+          <li class="footer__contact-item"><span>🕐</span><span>Mon–Sat: 9am – 7pm<br>Sunday: 10am – 5pm</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2025 Luxe Layers Salon. All rights reserved.</span>
+      <span>Designed with care for the modern salon.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

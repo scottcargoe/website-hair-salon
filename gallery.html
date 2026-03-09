@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse the Luxe Layers Salon portfolio — cuts, color, balayage, styling, and transformations by our expert team." />
+  <title>Gallery | Luxe Layers Salon</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">Luxe <span>Layers</span></a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html#book" class="nav__cta">Book Now</a>
+      <button class="nav__hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" role="dialog" aria-label="Mobile navigation">
+    <button class="nav__mobile-close" aria-label="Close menu">&times;</button>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html#book" class="btn btn-primary" style="margin-top:8px;width:fit-content;">Book Now</a>
+  </div>
+
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="page-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1600&q=80&auto=format&fit=crop');"></div>
+      <div class="page-hero__overlay"></div>
+      <div class="page-hero__content">
+        <span class="section-label" style="color:var(--color-gold-light);">Our Portfolio</span>
+        <h1>Style Gallery</h1>
+        <p>Every photo is a real client, a real transformation, and real craftsmanship.</p>
+      </div>
+    </section>
+
+    <!-- ==============================
+         GALLERY SECTION
+         ============================== -->
+    <section class="section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">Our Work</span>
+          <h2 id="gallery-heading" class="section-heading">Browse by Style</h2>
+          <p class="section-subtext">Click any image to view full size. Use the filters to browse by service type.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="gallery-filters" role="group" aria-label="Filter gallery by category">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="cuts">Cuts</button>
+          <button class="filter-btn" data-filter="color">Color</button>
+          <button class="filter-btn" data-filter="balayage">Balayage</button>
+          <button class="filter-btn" data-filter="styling">Styling</button>
+          <button class="filter-btn" data-filter="curls">Curls</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid" role="list" aria-label="Gallery images">
+
+          <div class="gallery-item" data-category="color" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=500&q=80&auto=format&fit=crop"
+              alt="Rich copper color transformation"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="cuts" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=500&q=80&auto=format&fit=crop"
+              alt="Sleek precision bob cut"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="balayage" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=500&q=80&auto=format&fit=crop"
+              alt="Warm blonde balayage"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="styling" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=500&q=80&auto=format&fit=crop"
+              alt="Voluminous blowout styling"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="curls" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=500&q=80&auto=format&fit=crop"
+              alt="Natural curl definition and shape"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="color" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=500&q=80&auto=format&fit=crop"
+              alt="Dimensional brunette color"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="cuts" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500&q=80&auto=format&fit=crop"
+              alt="Textured lob with face framing layers"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="balayage" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=500&q=80&auto=format&fit=crop"
+              alt="Sun-kissed balayage on dark base"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="styling" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?w=500&q=80&auto=format&fit=crop"
+              alt="Elegant updo for a special occasion"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="color" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=500&q=80&auto=format&fit=crop"
+              alt="Platinum blonde color"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="curls" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=500&q=80&auto=format&fit=crop"
+              alt="Defined coil pattern after a curl cut"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="cuts" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1526510747491-58f928ec870f?w=500&q=80&auto=format&fit=crop"
+              alt="Classic layered cut with movement"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="balayage" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=500&q=80&auto=format&fit=crop"
+              alt="Caramel balayage with toning"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="styling" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=500&q=80&auto=format&fit=crop"
+              alt="Polished waves blowout"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="color" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=500&q=80&auto=format&fit=crop"
+              alt="Warm toffee highlights"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="curls" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80&auto=format&fit=crop"
+              alt="Hydrated natural curls after treatment"
+              loading="lazy"
+            />
+            <div class="gallery-item__overlay">
+              <div class="gallery-item__overlay-icon">+</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM CALLOUT -->
+    <section class="section section--beige" aria-label="Follow us on Instagram">
+      <div class="container text-center">
+        <span class="section-label">Stay Connected</span>
+        <h2 class="section-heading">Follow Our Work on Instagram</h2>
+        <p class="section-subtext">We share new transformations, behind-the-scenes moments, and style inspiration daily at <strong>@luxelayerssalon</strong>.</p>
+        <a href="#" class="btn btn-outline-dark" style="margin-top:28px;">Follow @luxelayerssalon</a>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner" aria-label="Book an appointment">
+      <div class="cta-banner__bg" style="background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&q=80&auto=format&fit=crop');"></div>
+      <div class="cta-banner__overlay"></div>
+      <div class="cta-banner__content">
+        <span class="section-label" style="color:var(--color-gold-light);">Inspired?</span>
+        <h2>Bring Us Your Inspiration</h2>
+        <p>Screenshot your favourite look from our gallery and bring it to your appointment — we'll make it happen.</p>
+        <div class="cta-banner__actions">
+          <a href="contact.html#book" class="btn btn-primary">Book an Appointment</a>
+          <a href="services.html" class="btn btn-outline">View Services</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" role="dialog" aria-label="Image viewer" aria-modal="true">
+    <img class="lightbox__img" src="" alt="" />
+    <button class="lightbox__close" aria-label="Close image viewer">&times;</button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Previous image">&#8592;</button>
+    <button class="lightbox__nav lightbox__next" aria-label="Next image">&#8594;</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__logo">Luxe <span>Layers</span></div>
+        <p class="footer__desc">Midtown's premier hair studio — where artistry meets expertise.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">&#xe900;</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="TikTok">&#x266B;</a>
+          <a href="#" aria-label="Pinterest">P</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__col-title">Quick Links</div>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Services</div>
+        <ul class="footer__links">
+          <li><a href="services.html#cuts">Haircuts</a></li>
+          <li><a href="services.html#color">Coloring</a></li>
+          <li><a href="services.html#styling">Styling</a></li>
+          <li><a href="services.html#treatments">Treatments</a></li>
+          <li><a href="services.html#extensions">Extensions</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Visit Us</div>
+        <ul class="footer__contact-list">
+          <li class="footer__contact-item"><span>📍</span><span>248 Madison Avenue, Suite 4<br>New York, NY 10016</span></li>
+          <li class="footer__contact-item"><span>📞</span><a href="tel:+15559271834" style="color:inherit;">(555) 927-1834</a></li>
+          <li class="footer__contact-item"><span>🕐</span><span>Mon–Sat: 9am – 7pm<br>Sunday: 10am – 5pm</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2025 Luxe Layers Salon. All rights reserved.</span>
+      <span>Designed with care for the modern salon.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

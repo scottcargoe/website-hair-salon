@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Luxe Layers Salon — Precision cuts, expert color, and bespoke styling in the heart of Midtown. Book your appointment today." />
+  <title>Luxe Layers Salon | Hair Studio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ==============================
+       NAVIGATION
+       ============================== -->
+  <nav class="nav nav--transparent" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">Luxe <span>Layers</span></a>
+
+      <ul class="nav__links" role="list">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <a href="contact.html#book" class="nav__cta">Book Now</a>
+
+      <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile nav drawer -->
+  <div class="nav__mobile" role="dialog" aria-label="Mobile navigation">
+    <button class="nav__mobile-close" aria-label="Close menu">&times;</button>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html#book" class="btn btn-primary" style="margin-top:8px;width:fit-content;">Book Now</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ==============================
+         HERO
+         ============================== -->
+    <section class="hero" aria-label="Welcome to Luxe Layers Salon">
+      <div class="hero__bg"></div>
+      <div class="hero__overlay"></div>
+
+      <div class="hero__content">
+        <span class="hero__eyebrow">Midtown's Premier Hair Studio</span>
+        <h1 class="hero__title">
+          Where Every Strand Tells a <em>Story</em>
+        </h1>
+        <p class="hero__subtitle">
+          Precision cuts, transformative color, and bespoke styling tailored to you — by artists who love what they do.
+        </p>
+        <div class="hero__actions">
+          <a href="contact.html#book" class="btn btn-primary">Book an Appointment</a>
+          <a href="services.html" class="btn btn-outline">Explore Services</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <div class="hero__scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ==============================
+         INTRO / ABOUT SNIPPET
+         ============================== -->
+    <section class="section section--cream" aria-labelledby="intro-heading">
+      <div class="container">
+        <div class="intro">
+
+          <div class="intro__image-wrap fade-in">
+            <img
+              class="intro__image"
+              src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=80&auto=format&fit=crop"
+              alt="Stylist working on a client's hair"
+              loading="lazy"
+            />
+            <div class="intro__badge">
+              <strong>12</strong>
+              Years of Excellence
+            </div>
+          </div>
+
+          <div class="intro__text">
+            <span class="section-label">Our Story</span>
+            <h2 id="intro-heading" class="section-heading">More Than a Haircut.<br>It's an Experience.</h2>
+            <div class="intro__divider"></div>
+            <p>
+              Founded in 2012 by master stylist <strong>Elena Marchetti</strong>, Luxe Layers was born from a simple belief: every person deserves to leave the salon feeling genuinely beautiful — not just polished, but <em>themselves</em>.
+            </p>
+            <p style="color: var(--color-text-muted);">
+              We've built a team of passionate, award-winning stylists who bring craft, creativity, and genuine care to every appointment. From a quick trim to a full color transformation, we treat every visit as a collaboration.
+            </p>
+            <div style="display:flex; gap:16px; margin-top:32px; flex-wrap:wrap;">
+              <a href="about.html" class="btn btn-outline-dark">Meet the Team</a>
+              <a href="gallery.html" class="btn btn-primary">View Our Work</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         STATS STRIP
+         ============================== -->
+    <section class="section" style="padding-top:48px;padding-bottom:48px;">
+      <div class="container">
+        <div class="stats-row">
+          <div class="stat-block fade-in">
+            <div class="stat-block__number" data-count="12" data-suffix="+">0+</div>
+            <div class="stat-block__label">Years in Business</div>
+          </div>
+          <div class="stat-block fade-in delay-1">
+            <div class="stat-block__number" data-count="8" data-suffix="">0</div>
+            <div class="stat-block__label">Expert Stylists</div>
+          </div>
+          <div class="stat-block fade-in delay-2">
+            <div class="stat-block__number" data-count="4200" data-suffix="+">0+</div>
+            <div class="stat-block__label">Happy Clients</div>
+          </div>
+          <div class="stat-block fade-in delay-3">
+            <div class="stat-block__number" data-count="97" data-suffix="%">0%</div>
+            <div class="stat-block__label">5-Star Reviews</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         FEATURED SERVICES
+         ============================== -->
+    <section class="section section--beige" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">What We Offer</span>
+          <h2 id="services-heading" class="section-heading">Crafted for Every Hair Type</h2>
+          <p class="section-subtext">From classic cuts to creative color, our menu covers every service your hair needs — all under one roof.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <div class="service-card fade-in">
+            <img
+              class="service-card__image"
+              src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=600&q=80&auto=format&fit=crop"
+              alt="Precision haircut service"
+              loading="lazy"
+            />
+            <div class="service-card__body">
+              <div class="service-card__icon">✂️</div>
+              <h3 class="service-card__title">Precision Cuts</h3>
+              <p class="service-card__desc">Sculpted to suit your face shape, lifestyle, and personality. Every cut starts with a detailed consultation.</p>
+              <span class="service-card__price">From $65</span>
+            </div>
+          </div>
+
+          <div class="service-card fade-in delay-1">
+            <img
+              class="service-card__image"
+              src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80&auto=format&fit=crop"
+              alt="Hair coloring service"
+              loading="lazy"
+            />
+            <div class="service-card__body">
+              <div class="service-card__icon">🎨</div>
+              <h3 class="service-card__title">Color & Balayage</h3>
+              <p class="service-card__desc">From subtle highlights to bold transformations — our colorists are trained in the latest techniques.</p>
+              <span class="service-card__price">From $110</span>
+            </div>
+          </div>
+
+          <div class="service-card fade-in delay-2">
+            <img
+              class="service-card__image"
+              src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=600&q=80&auto=format&fit=crop"
+              alt="Blowout and styling service"
+              loading="lazy"
+            />
+            <div class="service-card__body">
+              <div class="service-card__icon">💨</div>
+              <h3 class="service-card__title">Blowouts & Styling</h3>
+              <p class="service-card__desc">Red carpet-ready looks for every occasion — whether it's date night or an important meeting.</p>
+              <span class="service-card__price">From $55</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div style="text-align:center;margin-top:40px;">
+          <a href="services.html" class="btn btn-outline-dark">View Full Menu & Pricing</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         TESTIMONIALS
+         ============================== -->
+    <section class="section section--cream" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">Client Love</span>
+          <h2 id="testimonials-heading" class="section-heading">What Our Guests Are Saying</h2>
+          <p class="section-subtext">Don't take our word for it — here's what keeps our clients coming back.</p>
+        </div>
+
+        <div class="testimonials-grid" style="margin-top:52px;">
+
+          <div class="testimonial-card fade-in">
+            <div class="stars">★★★★★</div>
+            <div class="testimonial-card__quote">"</div>
+            <p class="testimonial-card__text">
+              I've been to a lot of salons in this city and Luxe Layers is in a league of its own. Sofia listened to everything I wanted and delivered results beyond what I imagined. My balayage looks completely natural and so expensive.
+            </p>
+            <div class="testimonial-card__author">
+              <img
+                class="testimonial-card__avatar"
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80&auto=format&fit=crop&crop=face"
+                alt="Amanda R."
+                loading="lazy"
+              />
+              <div>
+                <div class="testimonial-card__name">Amanda R.</div>
+                <div class="testimonial-card__role">Loyal client since 2019</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card fade-in delay-1">
+            <div class="stars">★★★★★</div>
+            <div class="testimonial-card__quote">"</div>
+            <p class="testimonial-card__text">
+              As someone with thick, curly hair, finding a stylist who truly understands my texture was a journey. James is an absolute wizard. First appointment and I finally have a cut that works with my curls, not against them.
+            </p>
+            <div class="testimonial-card__author">
+              <img
+                class="testimonial-card__avatar"
+                src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80&auto=format&fit=crop&crop=face"
+                alt="Maya T."
+                loading="lazy"
+              />
+              <div>
+                <div class="testimonial-card__name">Maya T.</div>
+                <div class="testimonial-card__role">New client</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card fade-in delay-2">
+            <div class="stars">★★★★★</div>
+            <div class="testimonial-card__quote">"</div>
+            <p class="testimonial-card__text">
+              Treated myself to the keratin treatment and honestly it's changed my entire morning routine. The salon is gorgeous, the team is so warm, and my hair has never looked better. Worth every penny.
+            </p>
+            <div class="testimonial-card__author">
+              <img
+                class="testimonial-card__avatar"
+                src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=100&q=80&auto=format&fit=crop&crop=face"
+                alt="Christine L."
+                loading="lazy"
+              />
+              <div>
+                <div class="testimonial-card__name">Christine L.</div>
+                <div class="testimonial-card__role">Loyal client since 2021</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         CTA BANNER
+         ============================== -->
+    <section class="cta-banner" aria-label="Book an appointment">
+      <div class="cta-banner__bg"></div>
+      <div class="cta-banner__overlay"></div>
+      <div class="cta-banner__content">
+        <span class="section-label" style="color:var(--color-gold-light);">Ready for a Change?</span>
+        <h2>Your Best Hair Day Starts Here</h2>
+        <p>Openings available this week. New clients receive 15% off their first service.</p>
+        <div class="cta-banner__actions">
+          <a href="contact.html#book" class="btn btn-primary">Book an Appointment</a>
+          <a href="tel:+15559271834" class="btn btn-outline">Call Us: (555) 927-1834</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==============================
+       FOOTER
+       ============================== -->
+  <footer class="footer">
+    <div class="footer__grid">
+
+      <div>
+        <div class="footer__logo">Luxe <span>Layers</span></div>
+        <p class="footer__desc">
+          Midtown's premier hair studio — where artistry meets expertise. We believe great hair has the power to change how you feel about yourself.
+        </p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">&#xe900;</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="TikTok">&#x266B;</a>
+          <a href="#" aria-label="Pinterest">P</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Quick Links</div>
+        <ul class="footer__links" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Services</div>
+        <ul class="footer__links" role="list">
+          <li><a href="services.html#cuts">Haircuts</a></li>
+          <li><a href="services.html#color">Coloring</a></li>
+          <li><a href="services.html#styling">Styling</a></li>
+          <li><a href="services.html#treatments">Treatments</a></li>
+          <li><a href="services.html#extensions">Extensions</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Visit Us</div>
+        <ul class="footer__contact-list">
+          <li class="footer__contact-item">
+            <span>📍</span>
+            <span>248 Madison Avenue, Suite 4<br>New York, NY 10016</span>
+          </li>
+          <li class="footer__contact-item">
+            <span>📞</span>
+            <a href="tel:+15559271834" style="color:inherit;">(555) 927-1834</a>
+          </li>
+          <li class="footer__contact-item">
+            <span>✉️</span>
+            <a href="mailto:hello@luxelayers.com" style="color:inherit;">hello@luxelayers.com</a>
+          </li>
+          <li class="footer__contact-item">
+            <span>🕐</span>
+            <span>Mon–Sat: 9am – 7pm<br>Sunday: 10am – 5pm</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <span>&copy; 2025 Luxe Layers Salon. All rights reserved.</span>
+      <span>Designed with care for the modern salon.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
